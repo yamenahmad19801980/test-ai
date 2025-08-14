@@ -1,0 +1,5 @@
+{
+  "name": "Professional Headshot Generator",
+  "description": "Upload a photo and use AI to generate a more professional version of it. The AI will analyze your photo and create a new, studio-quality headshot.",
+  "requestFramePermissions": []
+}
